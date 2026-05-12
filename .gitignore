@@ -7,3 +7,6 @@ backups
 data/wizard.db-shm
 data/wizard.db-wal
 .trae
+
+.omc
+CLAUDE.md

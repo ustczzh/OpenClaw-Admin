@@ -2238,6 +2238,10 @@ function handleCreateProviderClick() {
         <NGridItem class="models-workbench-item" span="1 xl:12">
           <div class="models-panel">
             <NSpace justify="space-between" align="center" :size="8" class="models-panel-toolbar">
+              <div style="position: absolute; opacity: 0; height: 0; overflow: hidden; pointer-events: none;">
+                <input type="text" autocomplete="username" tabindex="-1" aria-hidden="true" />
+                <input type="password" autocomplete="current-password" tabindex="-1" aria-hidden="true" />
+              </div>
               <NInput
                 v-model:value="providerSearch"
                 size="small"
@@ -2317,10 +2321,15 @@ function handleCreateProviderClick() {
             </a>
           </NSpace>
           <NSpace vertical :size="8" style="margin-top: 10px;">
+            <div style="position: absolute; opacity: 0; height: 0; overflow: hidden; pointer-events: none;">
+              <input type="text" autocomplete="username" tabindex="-1" aria-hidden="true" />
+              <input type="password" autocomplete="current-password" tabindex="-1" aria-hidden="true" />
+            </div>
             <NInput
               v-model:value="quickProviderApiKeys[item.key]"
               type="password"
               show-password-on="click"
+              :input-props="{ autocomplete: 'new-password' }"
               :placeholder="t('pages.models.quick.keyPlaceholder')"
             />
             <NButton
