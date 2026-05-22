@@ -125,8 +125,8 @@ export class OpenClawGateway extends EventEmitter {
 
   async buildConnectParams() {
     const params = {
-      minProtocol: 3,
-      maxProtocol: 3,
+      minProtocol: 4,
+      maxProtocol: 4,
       client: {
         id: 'cli',
         displayName: 'OpenClaw Web Backend',
